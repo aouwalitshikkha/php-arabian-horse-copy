@@ -2,6 +2,10 @@
 
 A static HTML replica of the [PHP Arabian Horse Super](https://arabianhorsesuper.com/en/) homepage built with **Tailwind CSS** for testing and learning purposes.
 
+## Live Demo
+
+[https://aouwalitshikkha.github.io/php-arabian-horse-copy/](https://aouwalitshikkha.github.io/php-arabian-horse-copy/)
+
 ## What's Inside
 
 - `index.html` — Complete single-page replica with all sections (Hero, Products, Video, Vision/Mission, Factory, Footer)
